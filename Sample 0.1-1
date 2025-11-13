@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apex Ledger | Intelligent Financial Management</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap');
+        
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary-dark': '#111827',
+                        'primary-light': '#F9FAFB',
+                        'accent': '#06B6D4',
+                        'secondary': '#4B5563',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        '3xl': '0 35px 60px -15px rgba(0, 0, 0, 0.5)',
+                    }
+                }
+            }
+        }
+    </style>
+</head>
+<body class="bg-primary-dark text-primary-light font-sans">
+
+    <header class="p-4 md:px-8 border-b border-gray-800 sticky top-0 z-50 bg-primary-dark/95 backdrop-blur-sm">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <a href="#" class="text-2xl font-extrabold text-accent flex items-center">
+                <svg class="w-6 h-6 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 9V7a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2m2 4h10a2 2 0 002-2v-6a2 2 0 00-2-2H9a2 2 0 00-2 2v6a2 2 0 002 2zm7-5a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+                Apex Ledger
+            </a>
+            
+            <nav class="hidden md:flex space-x-6 text-sm font-medium">
+                <a href="#features" class="hover:text-accent transition duration-150">Features</a>
+                <a href="#security" class="hover:text-accent transition duration-150">Security</a>
+                <a href="#pricing" class="hover:text-accent transition duration-150">Pricing</a>
+                <a href="#" class="bg-accent text-primary-dark px-4 py-2 rounded-lg font-bold hover:bg-opacity-80 transition duration-150">Sign In</a>
+            </nav>
+            
+            <button class="md:hidden text-primary-light hover:text-accent focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        
+        <section class="py-20 md:py-32 text-center max-w-7xl mx-auto px-4">
+            <h2 class="text-5xl md:text-7xl font-extrabold mb-4 leading-tight">
+                Finance, <span class="text-accent">Simplified.</span>
+                <br>Security, <span class="text-accent">Amplified.</span>
+            </h2>
+            <p class="text-xl text-secondary mb-10 max-w-3xl mx-auto">
+                Take control of your wealth with **Apex Ledger**'s intelligent, AI-driven platform. Bank-grade security meets lightning-fast transactions.
+            </p>
+            <div class="flex justify-center space-x-4">
+                <a href="#" class="bg-accent text-primary-dark font-bold text-lg px-8 py-3 rounded-full hover:bg-opacity-90 transition duration-150 shadow-lg shadow-accent/30">
+                    Get Started Free
+                </a>
+                <a href="#" class="bg-gray-800 text-primary-light font-bold text-lg px-8 py-3 rounded-full hover:bg-gray-700 transition duration-150 border border-gray-700">
+                    See Demo
+                </a>
+            </div>
+            
+            <div class="mt-16 bg-gray-900 border border-gray-700 rounded-xl p-6 shadow-3xl">
+                <div class="h-64 md:h-96 w-full bg-gray-800 rounded-lg flex items-center justify-center text-secondary text-2xl font-mono">
+                    [Placeholder: Dashboard Mockup Image]
+                </div>
+            </div>
+        </section>
+
+        <section id="features" class="py-20 bg-gray-900 px-4">
+            <div class="max-w-7xl mx-auto">
+                <h3 class="text-4xl font-bold text-center mb-16">
+                    Designed for <span class="text-accent">Tomorrow's</span> Economy
+                </h3>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                    
+                    <div class="p-6 rounded-xl border border-gray-700 bg-primary-dark hover:shadow-2xl hover:border-accent transition duration-300">
+                        <div class="text-accent mb-4">
+                            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h18M3 14h18m-9-4v8m-7 0h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"></path></svg>
+                        </div>
+                        <h4 class="text-xl font-bold mb-3">Instant Transfers</h4>
+                        <p class="text-secondary">
+                            Move funds across borders in seconds, not days. Built on cutting-edge blockchain principles for speed.
+                        </p>
+                    </div>
+
+                    <div class="p-6 rounded-xl border border-gray-700 bg-primary-dark hover:shadow-2xl hover:border-accent transition duration-300">
+                        <div class="text-accent mb-4">
+                            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.001 12.001 0 002 15c0 3.36 1.83 6.3 4.546 7.828A12.002 12.002 0 0012 22h.008c2.868 0 5.56-1.12 7.51-3.136A12.001 12.001 0 0022 15c0-4.068-1.536-7.81-4.382-10.016z"></path></svg>
+                        </div>
+                        <h4 class="text-xl font-bold mb-3">Adaptive Security</h4>
+                        <p class="text-secondary">
+                            Multi-factor authentication and real-time fraud monitoring that learns and adapts to protect your assets.
+                        </p>
+                    </div>
+
+                    <div class="p-6 rounded-xl border border-gray-700 bg-primary-dark hover:shadow-2xl hover:border-accent transition duration-300">
+                        <div class="text-accent mb-4">
+                            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 3.055A9.947 9.947 0 0112 21.945M22 10a9.947 9.947 0 01-1 11.055M2 14A9.947 9.947 0 0122 14.945M12 22a10 10 0 010-20"></path></svg>
+                        </div>
+                        <h4 class="text-xl font-bold mb-3">Smart Insights</h4>
+                        <p class="text-secondary">
+                            AI-powered budgeting and forecasting that proactively identifies savings opportunities and risks.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="py-20 px-4">
+            <div class="max-w-4xl mx-auto text-center p-10 rounded-xl bg-accent text-primary-dark shadow-xl">
+                <h3 class="text-3xl md:text-4xl font-extrabold mb-4">Ready to Upgrade Your Finance?</h3>
+                <p class="text-lg mb-6">Join thousands of users who trust Apex Ledger for transparent and secure wealth management.</p>
+                <a href="#" class="bg-primary-dark text-accent font-bold px-8 py-3 rounded-full hover:bg-gray-800 transition duration-150 shadow-md">
+                    Create My Free Account
+                </a>
+            </div>
+        </section>
+        
+    </main>
+
+    <footer class="py-10 bg-gray-900 border-t border-gray-800 px-4">
+        <div class="max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-8 text-sm">
+            
+            <div>
+                <h5 class="font-bold text-lg mb-4 text-primary-light">Apex Ledger</h5>
+                <p class="text-secondary">Intelligent Finance.<br>Ultimate Security.</p>
+            </div>
+
+            <div>
+                <h5 class="font-bold mb-4 text-primary-light">Products</h5>
+                <ul class="space-y-2 text-secondary">
+                    <li><a href="#" class="hover:text-accent">Accounts</a></li>
+                    <li><a href="#" class="hover:text-accent">Investments</a></li>
+                    <li><a href="#" class="hover:text-accent">API Access</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h5 class="font-bold mb-4 text-primary-light">Company</h5>
+                <ul class="space-y-2 text-secondary">
+                    <li><a href="#" class="hover:text-accent">About Us</a></li>
+                    <li><a href="#" class="hover:text-accent">Careers</a></li>
+                    <li><a href="#" class="hover:text-accent">Press</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h5 class="font-bold mb-4 text-primary-light">Legal</h5>
+                <ul class="space-y-2 text-secondary">
+                    <li><a href="#" class="hover:text-accent">Terms of Service</a></li>
+                    <li><a href="#" class="hover:text-accent">Privacy Policy</a></li>
+                    <li><a href="#" class="hover:text-accent">Compliance</a></li>
+                </ul>
+            </div>
+
+        </div>
+        
+        <div class="max-w-7xl mx-auto mt-10 border-t border-gray-800 pt-6 text-center text-sm text-secondary">
+            &copy; 2025 Apex Ledger. All Rights Reserved.
+        </div>
+    </footer>
+
+</body>
+</html>
